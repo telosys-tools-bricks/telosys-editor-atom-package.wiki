@@ -51,6 +51,8 @@ It does the following actions :
 [https://atom.io/packages/telosys](https://atom.io/packages/telosys)
 
 
+
+
 ### Further information
 
 Under Windows the Atom token is stored in the Windows Credential Manager (so you only need to enter it once)
