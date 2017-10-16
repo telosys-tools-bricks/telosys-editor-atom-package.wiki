@@ -1,6 +1,6 @@
 ## Atom package publication
 
-The publication is managed by the **`apm`** command (Atom Package Manager) and **`git`**.
+The package publication is managed by the **`apm`** command (Atom Package Manager) and **`git`**.
 
 
 ### 1 - Get the package source with Git 
