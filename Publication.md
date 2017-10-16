@@ -2,11 +2,13 @@
 
 The publication is managed by the **`apm`** command (Atom Package Manager)
 
-1) Get the package source with Git 
+### 1 - Get the package source with Git 
 
+The git project must exist locally 
 
+**`git clone https://github.com/xxxx/yyy`**
 
-2) Publication 
+### 2 - Publication 
 
 Command line :  
 
