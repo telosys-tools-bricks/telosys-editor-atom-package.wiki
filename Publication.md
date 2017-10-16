@@ -13,10 +13,15 @@ The git project must exist locally
 Prerequisites : 
 
  You must have an Atom token before publishing 
- Visit your account : 
+ Visit your account : .
+
   [https://atom.io/account](https://atom.io/account)
-  redirects to the authorization page 
-  connect with GitHub account
+
+  redirects to the OAuth authorization page 
+
+  connect with GitHub account ( read only access )
+
+  get your token 
 
 Check the current folder contains the 'package.json' file 
 
