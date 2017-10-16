@@ -33,5 +33,15 @@ Command line :
 
 Use **`apm publish -h`** for more information 
 
+When the prompt "Token>" is printed by apm enter the Atom token 
+
+apm actions : 
+
+Change the version in the file "package.json"
+
+Git operations : 
+  Commit and push the change on GitHub 
+  Creates a tag "vXXX" with the new version ( see "Releases" on GitHub ) 
+  
 
 
