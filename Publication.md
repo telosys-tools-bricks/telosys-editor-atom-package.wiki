@@ -34,9 +34,9 @@ Command line :
 
 Use **`apm publish -h`** for more information 
 
-   The first time apm will ask for the token.
+    The first time apm will ask for the token.
 
-   When the prompt "Token>" is printed by apm enter the Atom token 
+    When the prompt "Token>" is printed by apm enter the Atom token 
 
 **apm** launches the publication... 
 
