@@ -10,6 +10,16 @@ The git project must exist locally
 
 ### 2 - Publication 
 
+Prerequisites : 
+
+ You must have an Atom token before publishing 
+ Visit your account : 
+  [https://atom.io/account](https://atom.io/account)
+  redirects to the authorization page 
+  connect with GitHub account
+
+Check the current folder contains the 'package.json' file 
+
 Command line :  
 
 **`apm publish major `**
