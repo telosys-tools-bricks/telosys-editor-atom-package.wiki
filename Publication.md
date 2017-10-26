@@ -32,7 +32,7 @@ Command line :
 
 **`cd  telosys-editor-atom-package`**
 
-**`apm publish major `**
+**`apm publish major `** or **`apm publish minor`**
 
 `major` : will increment the major version ( eg : '2.x.x' --> '3.x.x' )
 
