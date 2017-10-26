@@ -24,9 +24,13 @@ Check the current folder contains the 'package.json' file
 
   Get your Atom token 
 
+  The Atom token is kept in your workstation
+
 ### 3 - Publication 
 
 Command line :  
+
+**`cd  telosys-editor-atom-package`**
 
 **`apm publish major `**
 
