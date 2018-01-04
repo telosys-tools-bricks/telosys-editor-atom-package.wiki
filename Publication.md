@@ -35,6 +35,7 @@ Command line :
 **`apm publish major `** or **`apm publish minor`** or **`apm publish patch`**
 
 `major` : will increment the major version ( eg : '2.x.x' --> '3.x.x' )
+
 `minor` : will increment the minor version ( eg : 'x.2.x' --> 'x.3.x' )
 
 Use **`apm publish -h`** for more information 
